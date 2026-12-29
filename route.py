@@ -229,6 +229,15 @@ class RouteOperation(sequence_ordered(), ModelSQL, ModelView):
             return self.quantity_uom.digits
         return 2
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.quantity is not None:
+            parts.append(str(self.quantity))
+        if self.calculation:
+            field = type(self).calculation
+            parts.append(field.translated().__get__(self, type(self)))
+        return ' — '.join(parts) or super().get_rec_name(name)
+
 
 class RouteOperationSubcontract(metaclass=PoolMeta):
     __name__ = 'production.route.operation'
