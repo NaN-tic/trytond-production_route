@@ -233,3 +233,27 @@ msgstr "Categoria de centre de treball"
 msgctxt "view:production.work_center:"
 msgid "Work Center"
 msgstr "Centre de treball"
+
+msgctxt "field:production.work_center.category,active:"
+msgid "Active"
+msgstr "Actiu"
+
+msgctxt "model:production.operation.type,string:"
+msgid "Production Operation Type"
+msgstr "Tipus d'operació"
+
+msgctxt "model:production.route,string:"
+msgid "Production Route"
+msgstr "Ruta de producció"
+
+msgctxt "model:production.route.operation,string:"
+msgid "Production Route Operation"
+msgstr "Operació de la ruta de producció"
+
+msgctxt "model:production.work_center,string:"
+msgid "Production Work Center"
+msgstr "Centre de treball"
+
+msgctxt "model:production.work_center.category,string:"
+msgid "Production Work Center Category"
+msgstr "Categoria de centre de treball"
